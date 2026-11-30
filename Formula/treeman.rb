@@ -1,23 +1,23 @@
 class Treeman < Formula
   desc "Per-worktree development environment helper (DBs, hooks, test clones)"
   homepage "https://github.com/stubbedev/treeman"
-  version "2.5.136"
+  version "2.5.137"
   license "Apache-2.0 OR MIT"
 
   on_macos do
     depends_on arch: :arm64
     url "https://github.com/stubbedev/treeman/releases/download/v#{version}/treeman-#{version}-darwin-arm64.tar.gz"
-    sha256 "027a8d17b06995ee6f65c1c5f7df03c86500283cce1cb4ede4dc4657d15fe05a"
+    sha256 "ce0351a90ab887ad3263fcad0d1e58b6e7f1720e4b7a3a91c3dd7e151dfce026"
   end
 
   on_linux do
     on_arm do
       url "https://github.com/stubbedev/treeman/releases/download/v#{version}/treeman-#{version}-linux-arm64.tar.gz"
-      sha256 "cd6c49a5be5b9b9f1ebe453bc8aada8ad726f4b4fad58988feb1114bf8959a70"
+      sha256 "16cfa3bb699379655e79101270f3476d29fefca4b704359491a8ce973e16d854"
     end
     on_intel do
       url "https://github.com/stubbedev/treeman/releases/download/v#{version}/treeman-#{version}-linux-amd64.tar.gz"
-      sha256 "9142b4404459c2f4cc679fed582904ac342ecfbaa462ef08de06ca598b69f9ea"
+      sha256 "2660ba16a4330f5148d99f23d2a1e921e085bd36b24516714898e28e7c017750"
     end
   end
 
