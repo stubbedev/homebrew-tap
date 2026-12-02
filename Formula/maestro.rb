@@ -1,22 +1,22 @@
 class Maestro < Formula
   desc "Composer, natively: a drop-in replacement for the composer command"
   homepage "https://github.com/stubbedev/maestro"
-  version "1.1.0"
+  version "1.1.1"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/stubbedev/maestro/releases/download/v1.1.0/maestro_darwin_arm64"
-    sha256 "1d8e78b7609a529e29452fdd72b8f6e84ff075fafeb84f7ecdf7bc892564c089"
+    url "https://github.com/stubbedev/maestro/releases/download/v1.1.1/maestro_darwin_arm64"
+    sha256 "93e81f850f461cca259d6292e409edd2661adb17d7db3e7dbe980cbca87aa806"
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/stubbedev/maestro/releases/download/v1.1.0/maestro_linux_amd64"
-      sha256 "2db19d9c960c8bdfd2c4a1dca0c809b8a1ba4dd2b241ee6980a8bc3a796fdee8"
+      url "https://github.com/stubbedev/maestro/releases/download/v1.1.1/maestro_linux_amd64"
+      sha256 "4e1437f15fee88dc66d533f45f955ff4bbb15a6f134d107b7565a39c3dcdadde"
     else
-      url "https://github.com/stubbedev/maestro/releases/download/v1.1.0/maestro_linux_arm64"
-      sha256 "39137b90571ec6609009dd3b4861b967da3d12b3657d8a2e384d07b9aad687e6"
+      url "https://github.com/stubbedev/maestro/releases/download/v1.1.1/maestro_linux_arm64"
+      sha256 "548fdb8aff122990c78e2b0e742fab7d60197e0c67e562b9caf8320f4b20d205"
     end
   end
 
