@@ -1,23 +1,23 @@
 class Harness < Formula
   desc "Terminal-based AI coding assistant"
   homepage "https://github.com/stubbedev/harness"
-  version "1.0.4"
+  version "1.0.5"
   license "FSL-1.1-MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/stubbedev/harness/releases/download/v1.0.4/harness_darwin_arm64"
-      sha256 "6d2cd276c02c537545eb3522a580b78a7c2826be7e50080117ae34693d3641c6"
+      url "https://github.com/stubbedev/harness/releases/download/v1.0.5/harness_darwin_arm64"
+      sha256 "4471ab69e4490349e8a44ce0d3a0794a5a4011abd2d264b19ac7e06648206102"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/stubbedev/harness/releases/download/v1.0.4/harness_linux_amd64"
-      sha256 "af4a311cde7debe3f3bdbf5de8e26cb5473220d44c7c76b64378643a2e0ff579"
+      url "https://github.com/stubbedev/harness/releases/download/v1.0.5/harness_linux_amd64"
+      sha256 "d8b59a28a93a4fff2cf9b85ccdea6a18c99ae4ef0192354c4939107441f22c10"
     else
-      url "https://github.com/stubbedev/harness/releases/download/v1.0.4/harness_linux_arm64"
-      sha256 "420509739a53c6ac87eca1419e7b6fb42d714fed6bd3023a7240c8a9fc4706da"
+      url "https://github.com/stubbedev/harness/releases/download/v1.0.5/harness_linux_arm64"
+      sha256 "df4d5846da4f36344145645783d92b27be33e6f022568636134c93e14c26b499"
     end
   end
 
