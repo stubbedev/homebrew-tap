@@ -1,24 +1,24 @@
 class PartsFinder < Formula
   desc "MCP server for speccing servers from compatible hardware and finding deals"
   homepage "https://github.com/stubbedev/parts-finder-mcp"
-  version "0.1.21"
+  version "0.1.22"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/stubbedev/parts-finder-mcp/releases/download/v#{version}/parts-finder-#{version}-darwin-arm64.tar.gz"
-      sha256 "e3dc229084fd89bb7ba7f95fb50cef246feda05b3dc1a2731b803e2972e2a0c2"
+      sha256 "62173ef65f081efff152a8e977632fb5ee6c1624c81753ae93de692440c2c400"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/stubbedev/parts-finder-mcp/releases/download/v#{version}/parts-finder-#{version}-linux-arm64.tar.gz"
-      sha256 "293b1553b89dc50cf6074e90313f444b33de837ea9c7b8bc0b3fb73f9ce4a89c"
+      sha256 "ecd1c9cd58fdec2ba4cdac9a30e09635237af5047fb2d726778ffc3ece7b51fc"
     end
     on_intel do
       url "https://github.com/stubbedev/parts-finder-mcp/releases/download/v#{version}/parts-finder-#{version}-linux-amd64.tar.gz"
-      sha256 "51770f97ffe1839ffd31df7970e0064c0bda01d3a478e6a9792526c228a9cc9b"
+      sha256 "3c9e80c052eccf0dca00329dbb1f51824b8170a57d309a6dd25cbaf5b660100c"
     end
   end
 
