@@ -1,23 +1,23 @@
 class ProxyMcp < Formula
   desc "Aggregating MCP proxy with a real readiness gate"
   homepage "https://github.com/stubbedev/proxy-mcp"
-  version "0.0.25"
+  version "0.0.26"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
     url "https://github.com/stubbedev/proxy-mcp/releases/download/v#{version}/proxy-mcp-#{version}-darwin-arm64.tar.gz"
-    sha256 "31a476c5d81f8a6d4d70a95b59491ae05f3874982dd11df2a4e033e33240ab8f"
+    sha256 "fe89ab2bc216edab5267565154b0df02491a4a63a3b0f6ebd9234da2d1c3c87f"
   end
 
   on_linux do
     on_arm do
       url "https://github.com/stubbedev/proxy-mcp/releases/download/v#{version}/proxy-mcp-#{version}-linux-arm64.tar.gz"
-      sha256 "75a6c0f77da908198e2ef5c665d9a53f0953a6cb464026799b8e30bc0af07648"
+      sha256 "828a72e65f13e866200dc7b855e5ec88e5533e9187589ffb1ad40bc9e76d1177"
     end
     on_intel do
       url "https://github.com/stubbedev/proxy-mcp/releases/download/v#{version}/proxy-mcp-#{version}-linux-amd64.tar.gz"
-      sha256 "a2da9bb36826e88181cab7d297b07e0f7c3ab5ceb883f1ec5fa355cbced2db82"
+      sha256 "76f78fdfbaa7cc40202a36f6c394d58ee7c81456ebe4cdb62c6d13eaf3a9b637"
     end
   end
 
