@@ -14,6 +14,6 @@ updated automatically whenever the corresponding project publishes a release.
 | ds-mcp | `brew install stubbedev/tap/ds-mcp` | [stubbedev/ds-mcp](https://github.com/stubbedev/ds-mcp) |
 | parts-finder | `brew install stubbedev/tap/parts-finder` | [stubbedev/parts-finder-mcp](https://github.com/stubbedev/parts-finder-mcp) |
 | treeman | `brew install stubbedev/tap/treeman` | [stubbedev/treeman](https://github.com/stubbedev/treeman) |
-| laravel-dev-mcp | `brew install stubbedev/tap/laravel-dev-mcp` | [stubbedev/laravel-dev-mcp](https://github.com/stubbedev/laravel-dev-mcp) |
+| laraveld | `brew install stubbedev/tap/laraveld` | [stubbedev/laraveld](https://github.com/stubbedev/laraveld) |
 | pty-mcp | `brew install stubbedev/tap/pty-mcp` | [stubbedev/pty-mcp](https://github.com/stubbedev/pty-mcp) |
 | srv | `brew install stubbedev/tap/srv` | [stubbedev/srv](https://github.com/stubbedev/srv) |
