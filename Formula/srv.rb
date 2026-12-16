@@ -1,7 +1,7 @@
 class Srv < Formula
   desc "Traefik + TLS + DNS edge layer for static, proxy, and container sites"
   homepage "https://github.com/stubbedev/srv"
-  version "0.5.4"
+  version "0.5.5"
   license "MIT"
 
   depends_on "mkcert"
@@ -9,18 +9,18 @@ class Srv < Formula
   on_macos do
     on_arm do
       url "https://github.com/stubbedev/srv/releases/download/v#{version}/srv-#{version}-darwin-arm64.tar.gz"
-      sha256 "97772805ef9fb24003359441cbdcfd7d5daece72976838b783ecdeeaa36eea6e"
+      sha256 "6d647b186842b64374551e987478d78ce49d367d6a925b936071407f70d834e4"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/stubbedev/srv/releases/download/v#{version}/srv-#{version}-linux-arm64.tar.gz"
-      sha256 "8983e24abfae2c52a7cca6e10cf755209df5cd2949b0c6192a28c0bf30f1a77a"
+      sha256 "5bc5d598e74afbbe566e8d8381fccdcd65c141f7e7120a0b551231a1529b8bc8"
     end
     on_intel do
       url "https://github.com/stubbedev/srv/releases/download/v#{version}/srv-#{version}-linux-amd64.tar.gz"
-      sha256 "5768628841cc7bb5025ddc556979f17068a7e9eb703bf30ec9c7946113d0ddda"
+      sha256 "7c239cb8e2b678bf9e979c3fb80e0b6dbad4e1d02146780a1212e267f3229d91"
     end
   end
 
