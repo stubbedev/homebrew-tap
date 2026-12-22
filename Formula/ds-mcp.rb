@@ -1,23 +1,23 @@
 class DsMcp < Formula
   desc "Multi-engine data-source MCP server (MySQL, Postgres, SQLite, MSSQL, ClickHouse, MongoDB, Redis)"
   homepage "https://github.com/stubbedev/ds-mcp"
-  version "0.4.2"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/stubbedev/ds-mcp/releases/download/v0.4.2/ds-mcp_v0.4.2_aarch64-apple-darwin.tar.gz"
-      sha256 "a5635c7125c8b09b40ffede48b628d02995c558e29d038f0bca50f6d3e282041"
+      url "https://github.com/stubbedev/ds-mcp/releases/download/v0.5.0/ds-mcp_v0.5.0_darwin_arm64.tar.gz"
+      sha256 "899a6049b0abbe89c8aef6a8f572c174dd29a766902c03c34ec2ee1fbba313b7"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/stubbedev/ds-mcp/releases/download/v0.4.2/ds-mcp_v0.4.2_aarch64-unknown-linux-musl.tar.gz"
-      sha256 "563a5635d04b6cc7ff76936fd86dcd6a0c7605e3c61b5916c89190dbf6e200f1"
+      url "https://github.com/stubbedev/ds-mcp/releases/download/v0.5.0/ds-mcp_v0.5.0_linux_arm64.tar.gz"
+      sha256 "99b891dd1197f67afeba23f15c39123300b94eeea094ad7cef02ac247428e9b2"
     else
-      url "https://github.com/stubbedev/ds-mcp/releases/download/v0.4.2/ds-mcp_v0.4.2_x86_64-unknown-linux-musl.tar.gz"
-      sha256 "38d8dd41bb0e80843f5a18583598485c5e966f62cd408a6a357236e84a2d65a1"
+      url "https://github.com/stubbedev/ds-mcp/releases/download/v0.5.0/ds-mcp_v0.5.0_linux_amd64.tar.gz"
+      sha256 "9d51cc7d4c23c7a241aa5df5e8a87eda19edf6ac195202fddafc7be09cb738c8"
     end
   end
 
