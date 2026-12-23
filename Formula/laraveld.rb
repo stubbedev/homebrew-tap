@@ -1,24 +1,24 @@
 class Laraveld < Formula
   desc "Laravel dev CLI (serve with reload, autoscaled queues, websockets) and MCP server"
   homepage "https://github.com/stubbedev/laraveld"
-  version "2.2.0"
+  version "2.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/stubbedev/laraveld/releases/download/v#{version}/laraveld-#{version}-darwin-arm64.tar.gz"
-      sha256 "735ae9bd75173ff6d56ecbb75e3ee3511d50f16586bb3c47bcfd7e57b757d5e5"
+      sha256 "4192433456ac81be5aaa531d4e59e8612dfe3535bccd290e2b4ea893057f7d2c"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/stubbedev/laraveld/releases/download/v#{version}/laraveld-#{version}-linux-arm64.tar.gz"
-      sha256 "473ccc7b6a453baaa2e5549e326e671b3777e399822aca084401da65543e28b5"
+      sha256 "e20af603d7a5dc83c402b11367857bac77e316910c101d95f22d66f642bea076"
     end
     on_intel do
       url "https://github.com/stubbedev/laraveld/releases/download/v#{version}/laraveld-#{version}-linux-amd64.tar.gz"
-      sha256 "c036faed9587352aa6c4d5d7a00ae42df55258cb06d66cd4965e361023edebff"
+      sha256 "664fc51fb95a2130bd94495de8eff3ef067656985d030de2bdf05d5315c172f5"
     end
   end
 
